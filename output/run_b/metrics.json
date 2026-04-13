@@ -1,0 +1,111 @@
+{
+  "num_conversations": 100,
+  "diversity": {
+    "endpoint_entropy": 6.0220929734857584,
+    "category_coverage": 1.0,
+    "category_entropy": 2.2627107243948674,
+    "mean_pairwise_jaccard_distance": 0.9789980840560774,
+    "endpoint_entropy_normalized": 0.8645247580729372,
+    "endpoint_entropy_max_bits": 6.965784284662087,
+    "category_entropy_max_bits": 2.584962500721156
+  },
+  "quality": {
+    "mean_judge_score": 4.1925,
+    "min_judge_score": 2.75,
+    "max_judge_score": 5.0
+  },
+  "coverage": {
+    "multi_step_ratio": 0.64,
+    "multi_tool_ratio": 0.8,
+    "joint_multi_step_and_multi_tool_ratio": 0.64,
+    "mean_tool_calls": 3.2,
+    "mean_distinct_tools": 2.55,
+    "mean_turns": 12.22
+  },
+  "steering_stats": {
+    "total_conversations": 100,
+    "unique_endpoints_used": 85,
+    "unique_categories_used": 6,
+    "unique_tools_used": 22,
+    "top_endpoints": [
+      [
+        "Anime, manga and Novels Api/Get Novel By Id",
+        10
+      ],
+      [
+        "Beverages and Desserts/Get Desserts by there Id",
+        9
+      ],
+      [
+        "Cocktail/Receive the cocktail data",
+        8
+      ],
+      [
+        "Booking com/Room list of the hotel",
+        7
+      ],
+      [
+        "IATACodes/Cities Database API",
+        7
+      ],
+      [
+        "Booking com/List of Cities",
+        7
+      ],
+      [
+        "Airbnb Search/Get Accessibility Filters",
+        7
+      ],
+      [
+        "Forecast crypto and fiat currency exchange rates/Get banks in a country",
+        7
+      ],
+      [
+        "Booking com/Search hotels",
+        6
+      ],
+      [
+        "Airbnb Search/properties/get-price",
+        6
+      ]
+    ],
+    "top_categories": [
+      [
+        "Travel",
+        92
+      ],
+      [
+        "Finance",
+        35
+      ],
+      [
+        "Entertainment",
+        30
+      ],
+      [
+        "Commerce",
+        25
+      ],
+      [
+        "Food",
+        20
+      ],
+      [
+        "Weather",
+        12
+      ]
+    ],
+    "pattern_distribution": {
+      "sequential": 83,
+      "parallel": 17
+    },
+    "max_endpoint_uses_budget": 29
+  },
+  "generation_stats": {
+    "requested": 100,
+    "generated": 100,
+    "failed": 0,
+    "attrition_rate": 0.0,
+    "fallback_samples": 14
+  }
+}

@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.egg-info/
+dist/
+build/
+
+# Tool specs exceed GitHub size limits; keep locally or use Git LFS
+tools/Sports/transfermarkt_db.json
+tools/Sports/allsportsapi.json
+tools/Medical/the_cancer_imaging_archive.json
+tools/Finance/prague_stock_exchange.json

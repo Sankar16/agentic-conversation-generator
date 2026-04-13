@@ -1,0 +1,32 @@
+{
+  "registry": {
+    "num_tools": 24,
+    "num_endpoints": 125,
+    "num_categories": 6,
+    "categories": {
+      "Commerce": 4,
+      "Entertainment": 4,
+      "Finance": 4,
+      "Food": 4,
+      "Travel": 4,
+      "Weather": 4
+    }
+  },
+  "graph": {
+    "num_nodes": 125,
+    "num_edges": 8427,
+    "num_tools": 24,
+    "num_categories": 6,
+    "edge_types": {
+      "same_tool": 1625,
+      "same_category": 1935,
+      "data_flow": 4828,
+      "shared_params": 39
+    },
+    "data_flow_edges": 2543
+  },
+  "artifacts": {
+    "registry": "output/registry.json",
+    "graph": "output/tool_graph.json"
+  }
+}

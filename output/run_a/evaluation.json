@@ -1,0 +1,25 @@
+{
+  "num_conversations": 100,
+  "diversity": {
+    "endpoint_entropy": 5.843020222059526,
+    "category_coverage": 0.8333333333333334,
+    "category_entropy": 1.9443096227057368,
+    "mean_pairwise_jaccard_distance": 0.9748080307150888,
+    "endpoint_entropy_normalized": 0.8388172793299432,
+    "endpoint_entropy_max_bits": 6.965784284662087,
+    "category_entropy_max_bits": 2.584962500721156
+  },
+  "quality": {
+    "mean_judge_score": 4.1375,
+    "min_judge_score": 2.75,
+    "max_judge_score": 5.0
+  },
+  "coverage": {
+    "multi_step_ratio": 0.59,
+    "multi_tool_ratio": 0.83,
+    "joint_multi_step_and_multi_tool_ratio": 0.59,
+    "mean_tool_calls": 2.85,
+    "mean_distinct_tools": 2.41,
+    "mean_turns": 12.4
+  }
+}
