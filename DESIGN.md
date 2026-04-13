@@ -592,7 +592,7 @@ Iterative improvements to the tool graph, sampler, and tooling (see **§3** for 
 
 ### Pipeline / CLI
 
-- **CI:** `.github/workflows/ci.yml` runs **`pytest tests/`** with **`CI=true`** so the **100-conversation** mock E2E runs on every push (see README).
+- **CI:** `.github/workflows/ci.yml` runs **`pytest tests/`**; GitHub Actions sets **`CI=true`** in the job environment, so the **100-conversation** mock E2E runs on every push (see README).
 - **Diversity A/B:** `tests/test_diversity_ab_metrics.py` + optional **`output/diversity_ab_fixture_report.json`**.
 - **Smoke build:** `scripts/smoke_toolbench_build.py` for large ToolBench slices without generation.
 - **`sampling_constraints_for_cohort`** — explicit builder for multi vs remainder cohort constraints.

@@ -376,7 +376,7 @@ class TestEndToEndLarge:
     @pytest.mark.skipif(
         os.environ.get("RUN_LARGE_E2E") != "1"
         and os.environ.get("CI") != "true",
-        reason="Large e2e: set RUN_LARGE_E2E=1 locally, or run in CI (CI=true)",
+        reason="Large e2e: set RUN_LARGE_E2E=1 locally, or run under GitHub Actions (CI is set automatically)",
     )
     def test_100_conversations(self):
         data_dir = create_sample_toolbench_dir()

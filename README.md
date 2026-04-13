@@ -4,8 +4,8 @@ Multi-Agent Tool-Use Conversation Generator — produces synthetic multi-turn co
 
 ## CI and tests
 
-- **GitHub Actions:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs the full test suite on push/PR to `main`/`master`. **`CI=true`** is set there so the **large E2E** test (`100` conversations, mock LLM) runs automatically — no API key required.
-- **Locally:** By default the large E2E is skipped unless you set `RUN_LARGE_E2E=1` (Unix) or `$env:RUN_LARGE_E2E="1"` (PowerShell).
+- **GitHub Actions:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs `pytest tests/` on push/PR to `main`/`master`. GitHub Actions **injects `CI=true`** into the job environment by default, so the **large E2E** test (`100` conversations, mock LLM) runs in CI without setting anything extra — no API key required.
+- **Locally:** `CI` is usually unset, so the large E2E is skipped unless you set `RUN_LARGE_E2E=1` (Unix) or `$env:RUN_LARGE_E2E="1"` (PowerShell). (You can also run once with `CI=true pytest ...` if you want CI-like behavior.)
 
 ## Quick Start
 
@@ -177,7 +177,7 @@ The dataset is a JSONL file where each line is a conversation record:
 ## Running Tests
 
 ```bash
-# All tests (includes large E2E when CI=true or RUN_LARGE_E2E=1)
+# All tests (large E2E runs when CI is set by GitHub Actions, or set RUN_LARGE_E2E=1 locally)
 python3 -m pytest tests/ -v
 
 # Unit tests only
